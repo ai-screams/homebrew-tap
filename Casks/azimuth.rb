@@ -1,6 +1,6 @@
 cask "azimuth" do
-  version "2.0.1"
-  sha256 "3c7e5193e68c4e77a7fa7af62891c006b817535c97a3b7baf72f8ab7fc7b8192"
+  version "2.1.1"
+  sha256 "cb93d4db4c750dc67ec24222d6f05506f3a9b60da957185a800cc78baff62609"
 
   url "https://github.com/ai-screams/Azimuth/releases/download/v#{version}/Azimuth-#{version}.dmg",
       verified: "github.com/ai-screams/Azimuth/"
